@@ -107,6 +107,29 @@ characters = {
 			planning_skill = 4
 			logistics_skill = 3
 		}
+		gender = female
+	}
+
+	CSD_makoto_naegi = { ### NISEI - HARDLINER OFFICER ###
+		name = "Makoto Naegi"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/CSD/Portrait_CSD_Makoto_Naegi.dds"
+			}
+			army = {
+				large = "gfx/leaders/CSD/Portrait_CSD_Makoto_Naegi.dds"
+			}
+		}
+		field_marshal = {
+			politically_connected
+			armor_officer
+		}
+		skill = 3
+		attack_skill = 3
+		defense_skill = 2
+		planning_skill = 2
+		logistics_skill = 3
+
 	}
 
     ### Field Marshals ###
@@ -135,6 +158,7 @@ characters = {
 			planning_skill = 4
 			logistics_skill = 1
 		}
+		gender = female
 	}
 
 	
